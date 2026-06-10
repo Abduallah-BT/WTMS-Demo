@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+  padding-top: 90px;
+  direction: rtl;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background-color: #1d3557;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 9999;
+  box-sizing: border-box;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  margin-left: 20px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar .brand {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.card-wide {
+  width: 100%;
+  max-width: 1000px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form Elements */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-family: 'Cairo', sans-serif;
+  font-weight: bold;
+}
+
+.add {
+  background: #1d3557;
+  color: white;
+  width: auto;
+  padding: 6px 12px;
+}
+
+.edit {
+  background: #457b9d;
+  color: white;
+  width: auto;
+  padding: 6px 12px;
+}
+
+.delete {
+  background: #e63946;
+  color: white;
+  width: auto;
+  padding: 6px 12px;
+}
+
+.save {
+  background: #1d3557;
+  color: white;
+}
+
+.save:hover {
+  background: #457b9d;
+}
+
+.download {
+  background: #2a9d8f;
+  color: white;
+  width: auto;
+  padding: 6px 12px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: right;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #1d3557;
+  color: white;
+  font-weight: bold;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Grid layout for complex cards */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Modal styles from booking_form.html */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 0;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 900px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #1d3557, #457b9d);
+  color: white;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-header h2 { margin: 0; }
+.modal-close { background: none; border: none; color: white; font-size: 28px; cursor: pointer; }
+
+.modal-body { padding: 30px; }
+
+.building-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.floor {
+  background: #f9f9f9;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.units-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+}
+
+.unit-item {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.unit-item.selected {
+  background: linear-gradient(135deg, #1d3557, #457b9d);
+  color: white;
+  border-color: #1d3557;
+}
+
+.unit-item.occupied {
+  background: #ffe6e6;
+  border-color: #ff4444;
+  cursor: not-allowed;
+}
+
+.modal-footer {
+  padding: 20px 30px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btn-confirm { background: linear-gradient(135deg, #1d3557, #457b9d); color: white; padding: 10px 20px; border:none; border-radius:6px; cursor:pointer;}
+.btn-cancel { background: #ddd; color: #333; padding: 10px 20px; border:none; border-radius:6px; cursor:pointer; }
+
+/* Seat map layout */
+.seat-map-card { padding: 14px; border: 1px solid #ddd; border-radius: 12px; background: #fafbff; margin: 18px 0; }
+.seat-toggle { width: 100%; padding: 12px 0; background: linear-gradient(135deg, #1d3557, #457b9d); color: white; border: none; border-radius: 12px; cursor: pointer; font-weight: bold; }
+.seat-map-panel { display: none; }
+.seat-map-panel.visible { display: block; }
+
+.seat-layout { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); gap: 16px; }
+.seat-side { display: grid; gap: 10px; }
+.seat-map { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.aisle { width: 24px; min-height: 280px; background: linear-gradient(180deg, rgba(29,53,87,0.08), rgba(29,53,87,0.02)); border-radius: 12px; }
+
+.seat { border-radius: 12px; border: 1px solid #b7c0ce; background: #fff; padding: 16px 0; text-align: center; cursor: pointer; font-weight: bold; color: #1d3557; }
+.seat.available { background: #e8f0ff; }
+.seat.selected { background: #1d3557; color: white; }
+.seat.blocked { background: #ffe6e6; color: #9b2030; border-color: #f1b0b0; cursor: not-allowed; }
+
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-bottom: 4px solid #1d3557;
+}
+.stat-card h3 { color: #457b9d; margin: 0 0 10px; font-size: 16px; }
+.stat-card p { font-size: 24px; font-weight: bold; margin: 0; color: #1d3557; }

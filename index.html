@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الحجوزات</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <script src="db.js" defer></script>
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">WTMS Demo</div>
+      <ul>
+        <li><a href="#">لوحة التحكم</a></li>
+        <li><a href="properties.html">العقارات</a></li>
+        <li><a href="units.html">الوحدات</a></li>
+        <li><a href="customers.html">العملاء</a></li>
+        <li><a href="index.html">الحجوزات</a></li>
+        <li><a href="#">الدفعات</a></li>
+        <li><a href="reports.html">التقارير</a></li>
+      </ul>
+    </nav>
+
+    <h2>قائمة الحجوزات</h2>
+
+    <div
+      style="margin-bottom: 20px; max-width: 1000px; margin: 0 auto 20px auto"
+    >
+      <a href="add_booking.html"
+        ><button class="btn add">إضافة حجز جديد</button></a
+      >
+      <button class="btn add" onclick="alert('التقويم غير متوفر في الديمو')">
+        عرض التقويم
+      </button>
+    </div>
+
+    <div class="card filters-card">
+      <input type="text" id="filterCustomer" placeholder="اسم العميل" />
+      <input type="text" id="filterPhone" placeholder="رقم الهاتف" />
+      <input type="text" id="filterUnit" placeholder="رقم الوحدة" />
+      <input type="text" id="filterProperty" placeholder="اسم البرج" />
+      <label>من</label><input type="date" id="filterDateFrom" />
+      <label>إلى</label><input type="date" id="filterDateTo" />
+      <button class="btn add" onclick="renderBookings()">فرز</button>
+    </div>
+
+    <div id="bookingsContainer" style="max-width: 1000px; margin: 0 auto"></div>
+  </body>
+</html>

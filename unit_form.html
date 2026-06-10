@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>نموذج الوحدة</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <script src="db.js" defer></script>
+    <script src="unit_form.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">WTMS Demo</div>
+      <ul>
+        <li><a href="#">لوحة التحكم</a></li>
+        <li><a href="properties.html">العقارات</a></li>
+        <li><a href="units.html">الوحدات</a></li>
+        <li><a href="customers.html">العملاء</a></li>
+        <li><a href="index.html">الحجوزات</a></li>
+        <li><a href="#">الدفعات</a></li>
+        <li><a href="reports.html">التقارير</a></li>
+      </ul>
+    </nav>
+
+    <div class="card">
+      <h2 id="pageTitle">إضافة وحدة</h2>
+      <form id="unitForm" onsubmit="return false;">
+        <input type="hidden" id="id_unit" />
+
+        <label>العقار</label>
+        <select name="property_id" id="id_property_id" required>
+          <option value="">اختر العقار</option>
+        </select>
+
+        <label>رقم الوحدة</label>
+        <input type="text" name="number" id="id_number" required />
+
+        <label>الدور</label>
+        <input type="number" name="floor" id="id_floor" value="0" min="0" />
+        <small style="color: #666; margin-bottom: 10px; display: block"
+          >0 تعني الطابق الأرضي</small
+        >
+
+        <label>السعة (عدد الأفراد)</label>
+        <input
+          type="number"
+          name="capacity"
+          id="id_capacity"
+          value="1"
+          min="1"
+        />
+
+        <label>الحالة</label>
+        <select name="status" id="id_status">
+          <option value="فاضي" selected>فاضي</option>
+          <option value="محجوز">محجوز</option>
+          <option value="تحت الصيانة">تحت الصيانة</option>
+        </select>
+
+        <button class="btn save" type="submit">حفظ الوحدة</button>
+      </form>
+    </div>
+  </body>
+</html>

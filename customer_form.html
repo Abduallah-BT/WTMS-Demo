@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>نموذج العميل</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <script src="db.js" defer></script>
+    <script src="customer_form.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">WTMS Demo</div>
+      <ul>
+        <li><a href="#">لوحة التحكم</a></li>
+        <li><a href="properties.html">العقارات</a></li>
+        <li><a href="units.html">الوحدات</a></li>
+        <li><a href="customers.html">العملاء</a></li>
+        <li><a href="index.html">الحجوزات</a></li>
+        <li><a href="#">الدفعات</a></li>
+        <li><a href="reports.html">التقارير</a></li>
+      </ul>
+    </nav>
+
+    <div class="card">
+      <h2 id="pageTitle">إضافة عميل</h2>
+      <form id="customerForm" onsubmit="return false;">
+        <input type="hidden" id="id_customer" />
+
+        <label>اسم العميل</label>
+        <input type="text" name="name" id="id_name" required />
+
+        <label>رقم الموبايل</label>
+        <input type="text" name="phone" id="id_phone" />
+
+        <label>الرقم القومي</label>
+        <input type="text" name="national_id" id="id_national_id" />
+
+        <label>ملاحظات</label>
+        <input type="text" name="notes" id="id_notes" />
+
+        <button class="btn save" type="submit">حفظ العميل</button>
+      </form>
+    </div>
+  </body>
+</html>

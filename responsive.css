@@ -1,0 +1,59 @@
+/* Responsive helpers for WTMS demo */
+
+/* global box sizing */
+*, *:before, *:after { box-sizing: border-box; }
+
+/* Make navbar links horizontally scrollable on small screens */
+.navbar ul {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 8px 0;
+}
+
+.navbar ul li { margin-left: 12px; }
+
+/* Cards should be full width on small screens */
+.card { width: 100%; padding: 20px; }
+.card.card-wide { padding: 20px; }
+
+/* Tables: allow horizontal scroll when needed */
+table { display: block; width: 100%; overflow-x: auto; }
+th, td { white-space: nowrap; }
+
+/* Make grid two columns collapse to single column on small screens */
+.grid-2 { grid-template-columns: 1fr 1fr; }
+
+/* Seat layout should stack on small widths */
+.seat-layout { grid-template-columns: 1fr; }
+
+/* Modal content should be comfortable on small screens */
+.modal-content { width: 95%; max-width: 900px; }
+
+/* Responsive breakpoints */
+@media (max-width: 900px) {
+  .navbar .brand { font-size: 18px; }
+  body { padding-top: 80px; padding-left: 12px; padding-right: 12px; }
+}
+
+@media (max-width: 700px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .navbar { height: auto; align-items: center; padding: 10px; }
+  .navbar ul { gap: 8px; }
+  .modal-body { padding: 16px; }
+  .stat-card p { font-size: 20px; }
+}
+
+@media (max-width: 420px) {
+  .btn { padding: 8px; }
+  h2 { font-size: 20px; }
+}
+
+/* reports specific */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}

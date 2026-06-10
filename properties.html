@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>العقارات</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <script src="db.js" defer></script>
+    <script src="properties.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">WTMS Demo</div>
+      <ul>
+        <li><a href="#">لوحة التحكم</a></li>
+        <li><a href="properties.html">العقارات</a></li>
+        <li><a href="units.html">الوحدات</a></li>
+        <li><a href="customers.html">العملاء</a></li>
+        <li><a href="index.html">الحجوزات</a></li>
+        <li><a href="#">الدفعات</a></li>
+        <li><a href="reports.html">التقارير</a></li>
+      </ul>
+    </nav>
+
+    <h2>العقارات</h2>
+
+    <div
+      style="margin-bottom: 20px; max-width: 1000px; margin: 0 auto 20px auto"
+    >
+      <a href="property_form.html"
+        ><button class="btn add">إضافة عقار جديد</button></a
+      >
+    </div>
+
+    <div style="max-width: 1000px; margin: 0 auto">
+      <table id="propertiesTable">
+        <thead>
+          <tr>
+            <th>الاسم</th>
+            <th>النوع</th>
+            <th>العنوان</th>
+            <th>عدد الأدوار</th>
+            <th>حالة الإتاحة</th>
+            <th>إجراءات</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </body>
+</html>

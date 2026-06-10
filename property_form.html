@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>نموذج العقار</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <script src="db.js" defer></script>
+    <script src="property_form.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="brand">WTMS Demo</div>
+      <ul>
+        <li><a href="#">لوحة التحكم</a></li>
+        <li><a href="properties.html">العقارات</a></li>
+        <li><a href="units.html">الوحدات</a></li>
+        <li><a href="customers.html">العملاء</a></li>
+        <li><a href="index.html">الحجوزات</a></li>
+        <li><a href="#">الدفعات</a></li>
+        <li><a href="reports.html">التقارير</a></li>
+      </ul>
+    </nav>
+
+    <div class="card">
+      <h2 id="pageTitle">إضافة عقار</h2>
+      <form id="propertyForm" onsubmit="return false;">
+        <input type="hidden" id="id_property" />
+
+        <label>اسم العقار</label>
+        <input type="text" name="name" id="id_name" required />
+
+        <label>نوع العقار</label>
+        <select name="property_type" id="id_property_type">
+          <option value="عمارة/برج">عمارة/برج</option>
+          <option value="فيلا">فيلا</option>
+          <option value="مكتب">مكتب</option>
+          <option value="شقة">شقة</option>
+        </select>
+
+        <label>العنوان</label>
+        <input type="text" name="address" id="id_address" />
+
+        <label>عدد الأدوار</label>
+        <input
+          type="number"
+          name="number_of_floors"
+          id="id_number_of_floors"
+          value="0"
+          min="0"
+        />
+
+        <label>حالة الإتاحة</label>
+        <select id="id_status">
+          <option value="متاح" selected>متاح</option>
+          <option value="غير متاح">غير متاح</option>
+          <option value="تحت الصيانة">تحت الصيانة</option>
+        </select>
+
+        <button class="btn save" type="submit">حفظ العقار</button>
+      </form>
+    </div>
+  </body>
+</html>
